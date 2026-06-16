@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <!-- 主渐变背景 -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF0F5;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#FFE4EC;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#F5E6FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8D5F5;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- 光晕渐变 -->
+    <radialGradient id="bokeh1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFB6C1;stop-opacity:0.25" />
+      <stop offset="100%" style="stop-color:#FFB6C1;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="bokeh2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#DDA0DD;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#DDA0DD;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="bokeh3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#B0E0E6;stop-opacity:0.18" />
+      <stop offset="100%" style="stop-color:#B0E0E6;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="bokeh4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:0.12" />
+      <stop offset="100%" style="stop-color:#FFD700;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="bokeh5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:0" />
+    </radialGradient>
+
+    <!-- 星星闪烁滤镜 -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- 柔和阴影 -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 主背景 -->
+  <rect width="1920" height="1080" fill="url(#bgGrad)" />
+
+  <!-- ═══ 大面积光晕效果 - 营造梦幻氛围 ═══ -->
+  <ellipse cx="300" cy="200" rx="350" ry="300" fill="url(#bokeh1)" />
+  <ellipse cx="1600" cy="150" rx="400" ry="280" fill="url(#bokeh2)" />
+  <ellipse cx="960" cy="540" rx="500" ry="400" fill="url(#bokeh5)" />
+  <ellipse cx="200" cy="800" rx="300" ry="250" fill="url(#bokeh3)" />
+  <ellipse cx="1700" cy="850" rx="350" ry="300" fill="url(#bokeh1)" />
+  <ellipse cx="960" cy="100" rx="250" ry="200" fill="url(#bokeh4)" />
+  <ellipse cx="500" cy="500" rx="200" ry="180" fill="url(#bokeh2)" />
+  <ellipse cx="1400" cy="500" rx="220" ry="200" fill="url(#bokeh3)" />
+
+  <!-- ═══ 散落波点 - 半透明粉色 ═══ -->
+  <circle cx="120" cy="80" r="8" fill="#FF69B4" opacity="0.06" />
+  <circle cx="340" cy="150" r="12" fill="#FFB6C1" opacity="0.07" />
+  <circle cx="580" cy="60" r="6" fill="#DDA0DD" opacity="0.05" />
+  <circle cx="800" cy="180" r="10" fill="#FF69B4" opacity="0.06" />
+  <circle cx="1050" cy="90" r="14" fill="#FFB6C1" opacity="0.05" />
+  <circle cx="1300" cy="140" r="8" fill="#DDA0DD" opacity="0.07" />
+  <circle cx="1500" cy="70" r="11" fill="#FF69B4" opacity="0.06" />
+  <circle cx="1750" cy="160" r="9" fill="#FFB6C1" opacity="0.05" />
+  <circle cx="90" cy="350" r="13" fill="#DDA0DD" opacity="0.06" />
+  <circle cx="450" cy="400" r="7" fill="#FF69B4" opacity="0.05" />
+  <circle cx="700" cy="320" r="15" fill="#FFB6C1" opacity="0.06" />
+  <circle cx="1100" cy="380" r="9" fill="#DDA0DD" opacity="0.07" />
+  <circle cx="1400" cy="350" r="11" fill="#FF69B4" opacity="0.05" />
+  <circle cx="1650" cy="420" r="8" fill="#FFB6C1" opacity="0.06" />
+  <circle cx="1800" cy="300" r="12" fill="#DDA0DD" opacity="0.05" />
+  <circle cx="200" cy="600" r="10" fill="#FF69B4" opacity="0.06" />
+  <circle cx="500" cy="700" r="14" fill="#FFB6C1" opacity="0.05" />
+  <circle cx="850" cy="650" r="8" fill="#DDA0DD" opacity="0.07" />
+  <circle cx="1200" cy="720" r="12" fill="#FF69B4" opacity="0.06" />
+  <circle cx="1550" cy="680" r="6" fill="#FFB6C1" opacity="0.05" />
+  <circle cx="1800" cy="600" r="10" fill="#DDA0DD" opacity="0.06" />
+  <circle cx="150" cy="900" r="11" fill="#FF69B4" opacity="0.05" />
+  <circle cx="400" cy="950" r="9" fill="#FFB6C1" opacity="0.06" />
+  <circle cx="750" cy="880" r="13" fill="#DDA0DD" opacity="0.05" />
+  <circle cx="1050" cy="960" r="7" fill="#FF69B4" opacity="0.07" />
+  <circle cx="1350" cy="900" r="10" fill="#FFB6C1" opacity="0.06" />
+  <circle cx="1600" cy="950" r="14" fill="#DDA0DD" opacity="0.05" />
+  <circle cx="1850" cy="880" r="8" fill="#FF69B4" opacity="0.06" />
+
+  <!-- ═══ 散落爱心 - 半透明装饰 ═══ -->
+  <g transform="translate(180, 120) scale(0.6) rotate(-15)" opacity="0.05">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#FF69B4" />
+  </g>
+  <g transform="translate(650, 80) scale(0.5) rotate(10)" opacity="0.04">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#FF69B4" />
+  </g>
+  <g transform="translate(1200, 100) scale(0.7) rotate(-8)" opacity="0.05">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#DDA0DD" />
+  </g>
+  <g transform="translate(1700, 200) scale(0.45) rotate(20)" opacity="0.04">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#FF69B4" />
+  </g>
+  <g transform="translate(100, 500) scale(0.55) rotate(12)" opacity="0.04">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#DDA0DD" />
+  </g>
+  <g transform="translate(900, 450) scale(0.4) rotate(-20)" opacity="0.05">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#FF69B4" />
+  </g>
+  <g transform="translate(1500, 550) scale(0.6) rotate(5)" opacity="0.04">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#DDA0DD" />
+  </g>
+  <g transform="translate(350, 800) scale(0.5) rotate(-10)" opacity="0.05">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#FF69B4" />
+  </g>
+  <g transform="translate(1100, 850) scale(0.45) rotate(15)" opacity="0.04">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#DDA0DD" />
+  </g>
+  <g transform="translate(1750, 750) scale(0.55) rotate(-5)" opacity="0.05">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#FF69B4" />
+  </g>
+
+  <!-- ═══ 星星装饰 - 带柔光 ═══ -->
+  <g filter="url(#softGlow)">
+    <polygon points="250,250 255,265 270,265 258,275 262,290 250,280 238,290 242,275 230,265 245,265" fill="#FFD700" opacity="0.12" />
+    <polygon points="1600,350 1604,362 1616,362 1606,370 1610,382 1600,374 1590,382 1594,370 1584,362 1596,362" fill="#FFD700" opacity="0.1" />
+    <polygon points="950,200 954,212 966,212 956,220 960,232 950,224 940,232 944,220 934,212 946,212" fill="#FFD700" opacity="0.08" />
+    <polygon points="500,600 503,609 512,609 505,615 507,624 500,618 493,624 495,615 488,609 497,609" fill="#FFD700" opacity="0.1" />
+    <polygon points="1400,700 1403,709 1412,709 1405,715 1407,724 1400,718 1393,724 1395,715 1388,709 1397,709" fill="#FFD700" opacity="0.09" />
+    <polygon points="80,750 83,759 92,759 85,765 87,774 80,768 73,774 75,765 68,759 77,759" fill="#FFD700" opacity="0.08" />
+    <polygon points="1800,500 1803,509 1812,509 1805,515 1807,524 1800,518 1793,524 1795,515 1788,509 1797,509" fill="#FFD700" opacity="0.1" />
+  </g>
+
+  <!-- ═══ 小花装饰 ═══ -->
+  <g transform="translate(420, 250)" opacity="0.06">
+    <ellipse cx="0" cy="-8" rx="4" ry="7" fill="#FFB6C1" />
+    <ellipse cx="7" cy="0" rx="4" ry="7" fill="#FFB6C1" transform="rotate(90 7 0)" />
+    <ellipse cx="0" cy="8" rx="4" ry="7" fill="#FFB6C1" />
+    <ellipse cx="-7" cy="0" rx="4" ry="7" fill="#FFB6C1" transform="rotate(90 -7 0)" />
+    <circle cx="0" cy="0" r="3" fill="#FFD700" />
+  </g>
+  <g transform="translate(1350, 180)" opacity="0.05">
+    <ellipse cx="0" cy="-8" rx="4" ry="7" fill="#DDA0DD" />
+    <ellipse cx="7" cy="0" rx="4" ry="7" fill="#DDA0DD" transform="rotate(90 7 0)" />
+    <ellipse cx="0" cy="8" rx="4" ry="7" fill="#DDA0DD" />
+    <ellipse cx="-7" cy="0" rx="4" ry="7" fill="#DDA0DD" transform="rotate(90 -7 0)" />
+    <circle cx="0" cy="0" r="3" fill="#FFD700" />
+  </g>
+  <g transform="translate(750, 750)" opacity="0.06">
+    <ellipse cx="0" cy="-8" rx="4" ry="7" fill="#FFB6C1" />
+    <ellipse cx="7" cy="0" rx="4" ry="7" fill="#FFB6C1" transform="rotate(90 7 0)" />
+    <ellipse cx="0" cy="8" rx="4" ry="7" fill="#FFB6C1" />
+    <ellipse cx="-7" cy="0" rx="4" ry="7" fill="#FFB6C1" transform="rotate(90 -7 0)" />
+    <circle cx="0" cy="0" r="3" fill="#FFD700" />
+  </g>
+  <g transform="translate(1550, 850)" opacity="0.05">
+    <ellipse cx="0" cy="-8" rx="4" ry="7" fill="#DDA0DD" />
+    <ellipse cx="7" cy="0" rx="4" ry="7" fill="#DDA0DD" transform="rotate(90 7 0)" />
+    <ellipse cx="0" cy="8" rx="4" ry="7" fill="#DDA0DD" />
+    <ellipse cx="-7" cy="0" rx="4" ry="7" fill="#DDA0DD" transform="rotate(90 -7 0)" />
+    <circle cx="0" cy="0" r="3" fill="#FFD700" />
+  </g>
+
+  <!-- ═══ 彩带纸屑 - 静态装饰 ═══ -->
+  <rect x="300" y="300" width="4" height="10" rx="1" fill="#FF69B4" opacity="0.08" transform="rotate(30 302 305)" />
+  <rect x="700" y="150" width="3" height="8" rx="1" fill="#87CEEB" opacity="0.07" transform="rotate(-20 701 154)" />
+  <rect x="1100" y="400" width="4" height="9" rx="1" fill="#DDA0DD" opacity="0.08" transform="rotate(45 1102 404)" />
+  <rect x="1500" y="250" width="3" height="8" rx="1" fill="#FFD700" opacity="0.07" transform="rotate(-35 1501 254)" />
+  <rect x="200" y="650" width="4" height="10" rx="1" fill="#FFB6C1" opacity="0.08" transform="rotate(15 202 655)" />
+  <rect x="900" y="800" width="3" height="8" rx="1" fill="#87CEEB" opacity="0.07" transform="rotate(-25 901 804)" />
+  <rect x="1300" y="600" width="4" height="9" rx="1" fill="#FF69B4" opacity="0.08" transform="rotate(40 1302 604)" />
+  <rect x="1700" y="700" width="3" height="8" rx="1" fill="#DDA0DD" opacity="0.07" transform="rotate(-15 1701 704)" />
+  <circle cx="550" cy="500" r="3" fill="#FFD700" opacity="0.07" />
+  <circle cx="1000" cy="300" r="2.5" fill="#FF69B4" opacity="0.06" />
+  <circle cx="1450" cy="500" r="3" fill="#87CEEB" opacity="0.07" />
+  <circle cx="350" cy="900" r="2.5" fill="#DDA0DD" opacity="0.06" />
+  <circle cx="1200" cy="950" r="3" fill="#FFD700" opacity="0.07" />
+
+  <!-- ═══ 蝴蝶结装饰 ═══ -->
+  <g transform="translate(960, 50) scale(0.8)" opacity="0.06">
+    <path d="M0 0 Q-15 -15 -20 -5 Q-25 5 -10 3 Z" fill="#FF69B4" />
+    <path d="M0 0 Q15 -15 20 -5 Q25 5 10 3 Z" fill="#FF69B4" />
+    <circle cx="0" cy="0" r="3" fill="#E91E8C" />
+  </g>
+
+  <!-- ═══ 顶部和底部柔光带 ═══ -->
+  <linearGradient id="topGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.3" />
+    <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+  </linearGradient>
+  <linearGradient id="bottomGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" style="stop-color:#F0E6FF;stop-opacity:0" />
+    <stop offset="100%" style="stop-color:#F0E6FF;stop-opacity:0.2" />
+  </linearGradient>
+  <rect x="0" y="0" width="1920" height="200" fill="url(#topGlow)" />
+  <rect x="0" y="880" width="1920" height="200" fill="url(#bottomGlow)" />
+</svg>

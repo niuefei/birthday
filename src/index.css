@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Quicksand', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 全屏锁定：禁止任何滚动 */
+html, body {
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #FFF0F5 0%, #FFE4EC 40%, #F0E6FF 100%);
+  background-attachment: fixed;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ══════════════════════════════════════
+   中心主标题样式 - 渐变+闪光+强阴影
+   ══════════════════════════════════════ */
+.cover-page .cover-main-title {
+  background: linear-gradient(135deg, #FF1493 0%, #FF69B4 25%, #E6B0D4 50%, #C9A0DC 75%, #FF1493 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: coverTitleShimmer 4s ease-in-out infinite;
+  filter: drop-shadow(0 4px 16px rgba(255, 20, 147, 0.45)) drop-shadow(0 2px 4px rgba(255, 105, 180, 0.3));
+}
+
+.cover-page .cover-title-line1 {
+  animation: coverTitleFloat1 4s ease-in-out infinite;
+}
+
+.cover-page .cover-title-line2 {
+  animation: coverTitleFloat2 4s ease-in-out infinite 0.5s;
+}
+
+/* ══════════════════════════════════════
+   蜡烛火焰动画 - 闪烁摇曳
+   ══════════════════════════════════════ */
+@keyframes candleFlame {
+  0%, 100% { transform: scale(1) translateY(0); opacity: 0.9; }
+  25% { transform: scale(1.05) translateY(-1px); opacity: 1; }
+  50% { transform: scale(1.12) translateY(-3px); opacity: 0.85; }
+  75% { transform: scale(0.95) translateY(-1px); opacity: 1; }
+}
+
+.cake-flame ellipse {
+  animation: candleFlame 1.5s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.cake-flame ellipse:nth-child(1) { animation-delay: 0s; animation-duration: 1.3s; }
+.cake-flame ellipse:nth-child(2) { animation-delay: 0.15s; animation-duration: 1.1s; }
+.cake-flame ellipse:nth-child(3) { animation-delay: 0.3s; animation-duration: 1.5s; }
+.cake-flame ellipse:nth-child(4) { animation-delay: 0.1s; animation-duration: 1.2s; }
+.cake-flame ellipse:nth-child(5) { animation-delay: 0.45s; animation-duration: 1.4s; }
+.cake-flame ellipse:nth-child(6) { animation-delay: 0.25s; animation-duration: 1.1s; }
+
+/* ══════════════════════════════════════
+   彩带纸屑飘落动画
+   ══════════════════════════════════════ */
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-2%) rotate(0deg) translateX(0);
+    opacity: 1;
+  }
+  25% {
+    transform: translateY(25vh) rotate(90deg) translateX(15px);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(50vh) rotate(180deg) translateX(-10px);
+    opacity: 0.7;
+  }
+  75% {
+    transform: translateY(75vh) rotate(270deg) translateX(12px);
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(105vh) rotate(360deg) translateX(-5px);
+    opacity: 0;
+  }
+}
+
+.animate-confetti-fall {
+  animation: confetti-fall linear infinite;
+}
+
+/* ══════════════════════════════════════
+   中心区域入场动画
+   ══════════════════════════════════════ */
+.cover-page .cover-center-area {
+  animation: centerAreaIn 1.2s ease-out forwards;
+}
+
+@keyframes centerAreaIn {
+  0% { opacity: 0; transform: translateX(-50%) translateY(-20px) scale(0.9); }
+  100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+}
+
+/* ══════════════════════════════════════
+   封面页标题样式（旧版兼容）
+   ══════════════════════════════════════ */
+.cover-page .cover-title {
+  background: linear-gradient(135deg, #FF69B4 0%, #E6B0D4 30%, #C9A0DC 60%, #FF69B4 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: coverTitleShimmer 4s ease-in-out infinite;
+  filter: drop-shadow(0 2px 8px rgba(255, 105, 180, 0.3));
+}
+
+.cover-page .cover-title-line1 {
+  animation: coverTitleFloat1 4s ease-in-out infinite;
+}
+
+.cover-page .cover-title-line2 {
+  animation: coverTitleFloat2 4s ease-in-out infinite 0.5s;
+}
+
+@keyframes coverTitleShimmer {
+  0%, 100% { background-position: 0% center; }
+  50% { background-position: 100% center; }
+}
+
+@keyframes coverTitleFloat1 {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-6px) rotate(1deg); }
+}
+
+@keyframes coverTitleFloat2 {
+  0%, 100% { transform: translateY(0) rotate(1deg); }
+  50% { transform: translateY(-8px) rotate(-1deg); }
+}
+
+/* ══════════════════════════════════════
+   宝丽来照片入场动画
+   ══════════════════════════════════════ */
+.cover-page .cover-main-photo {
+  animation: coverPhotoFadeIn 1.5s ease-out forwards;
+}
+
+@keyframes coverPhotoFadeIn {
+  0% { opacity: 0; transform: translateX(-50%) translateY(20px) scale(0.95); }
+  100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+}
+
+/* 散落宝丽来照片入场 - 带旋转 */
+.cover-page .cover-polaroid {
+  animation: polaroidIn 1s ease-out forwards;
+  opacity: 0;
+}
+
+.cover-page .cover-polaroid:nth-of-type(1) { animation-delay: 0.2s; }
+.cover-page .cover-polaroid:nth-of-type(2) { animation-delay: 0.5s; }
+.cover-page .cover-polaroid:nth-of-type(3) { animation-delay: 0.8s; }
+
+@keyframes polaroidIn {
+  0% { opacity: 0; transform: rotate(var(--polaroid-rotate, 0deg)) translateY(25px) scale(0.9); }
+  100% { opacity: 1; transform: rotate(var(--polaroid-rotate, 0deg)) translateY(0) scale(1); }
+}
+
+/* ══════════════════════════════════════
+   祝福文字入场动画
+   ══════════════════════════════════════ */
+.cover-page .cover-blessing {
+  animation: coverBlessingIn 1.2s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes coverBlessingIn {
+  0% { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ══════════════════════════════════════
+   标题区域入场
+   ══════════════════════════════════════ */
+.cover-page .cover-title-area {
+  animation: titleAreaIn 1s ease-out forwards;
+}
+
+@keyframes titleAreaIn {
+  0% { opacity: 0; transform: translateY(-15px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ══════════════════════════════════════
+   宝丽来卡片悬浮交互
+   ══════════════════════════════════════ */
+.cover-page .cover-polaroid:hover,
+.cover-page .cover-main-photo:hover {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  z-index: 25 !important;
+}
+
+.cover-page .cover-polaroid:hover > div,
+.cover-page .cover-main-photo:hover > div {
+  box-shadow: 0 8px 40px rgba(255, 105, 180, 0.35);
+}
